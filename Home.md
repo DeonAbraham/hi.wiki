@@ -2,4 +2,4 @@
 
 [Proxy102](https://virginiabeachofficial.us.to/rx)
 
-[chrome](chrome://settings/people)
+[hi](chrome://settings/people)
